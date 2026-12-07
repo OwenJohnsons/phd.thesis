@@ -7,3 +7,12 @@
 *.gz
 *.lof
 *.lot
+
+# build outputs
+/thesis-master.pdf
+*.fls
+*.fdb_latexmk
+*.auxlock
+*.synctex.gz
+*.bak*
+tikz-cache/
